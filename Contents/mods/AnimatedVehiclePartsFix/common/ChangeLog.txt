@@ -33,3 +33,10 @@ Changed:
 Added:
 - Added a main menu modal if ZombieBuddy is missing or if the mod was not approved at game launch
 [ ------ ]
+
+[ v1.2.3 - 12.01.2026 ]
+Changed:
+- Added game version detection for compatibility with Build 42.23 (currently in pre-release).
+- On 42.23 and later, only the headlight/tail light fix is applied, since TIS fixed the misaligned parts bug in vanilla.
+- On 42.22 and earlier, the full fix (parts + lights) is still applied.
+[ ------ ]

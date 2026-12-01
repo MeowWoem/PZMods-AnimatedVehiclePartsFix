@@ -4,11 +4,12 @@ title=[B42] Animated Vehicle Parts Fix [ZombieBuddy]
 description=[h1]Don't forget to rate my mod if you enjoy it. Thank you![/h1]
 description=
 description=[h2]Description[/h2]
-description=Are you using mods like KI5 vehicles or Vanilla Vehicles Animated?
+description=Are you using mods like [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2490220997]KI5 vehicles[/url] or [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3281755175]Vanilla Vehicles Animated[/url]?
 description=Are you annoyed by animated vehicle parts collapsing into a broken mess at the center of your car?
 description=Tired of coming back to your base or parking lot only to find doors, hoods, and custom armor pieces from SVU floating at coordinate (0,0,0) of the vehicle because the engine was left running?
 description=
-description=Thanks to this mod, Java bytecode instrumentation fixes this engine-level bug so your animated vehicles remain perfectly intact when reloading chunks!
+description=This mod is an [b]engine-level fix[/b] designed to work alongside them — [b]it does not replace your vehicle mods[/b], it fixes the game engine! So your favorite vehicle mods no longer have to suffer from a game bug.
+description=With this mod your animated vehicles remain perfectly intact when reloading chunks!
 description=
 description=[h2]Features[/h2][list]
 description=[*] [b]Animated Vehicle Fix:[/b] Fixes the bug where vehicle parts reset and misalign to the center of the vehicle after leaving and returning to an active chunk while the engine is running.
@@ -20,8 +21,22 @@ description=
 description=[h2]Requirements[/h2]
 description=[b][url=https://steamcommunity.com/workshop/filedetails/?id=3619862853]ZombieBuddy[/url]:[/b] Since the bug is specific to the game's Java engine, ZombieBuddy is required.
 description=
+description=[h2]Recommended mods[/h2][list]
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3281755175]Vanilla Vehicles Animated[/url]
+description=[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=2490220997]KI5 Vehicles Collection[/url]
+description=[/list]
+description=
+description=[h2]Compatibility[/h2][list]
+description=[*]Compatible with absolutely every vehicle mods (even not animated for the headlight fix)
+description=[/list]
+description=
+description=[h2]ZOMBIE BUDDY INSTALLATION GUIDE[/h2]
+description=[url=https://steamcommunity.com/sharedfiles/filedetails/?id=3810642862]You can  easily install ZB by following this guide[/url]
+description=
 description=[h2]Multiplayer Compatibility[/h2]
 description=This bug is strictly exclusive to [b]Singleplayer[/b] mode. If you are playing on a Multiplayer server (Hosted or Dedicated), this mod is [b]not required[/b] as the issue does not occur in MP.
+description=
+description=[h2]I will not be providing technical support for installing ZombieBuddy. Instead, ask for help in the comments section of the ZombieBuddy Workshop page or its temporary fix for B42.21.[/h2]
 description=
 description=[h2]Credits[/h2]
 description=[b]Code & Design:[/b] Amenophis
@@ -30,6 +45,9 @@ description=[b]Special Thanks:[/b] Full rewrite but inspired by the original con
 description=
 description=[h2]Sources[/h2]
 description=[url=https://github.com/MeowWoem/PZMods-AnimatedVehiclePartsFix/tree/main]AnimatedVehiclePartsFix on GitHub[/url]
+description=
+description=[h2]Security[/h2]
+description=If you are concerned about security, please read this: [url=https://github.com/MeowWoem/PZMods-AnimatedVehiclePartsFix/blob/main/Docs/SECURITYCHECK.MD]Security & Integrity Guide[/url]
 description=
 description=[hr][/hr]
 description=Keep your tuned and animated rides looking exactly as they should.
